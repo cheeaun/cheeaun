@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [pritamux/ui-perspective-shots - An agent skill for launch videos and stills of a product's real UI on a tilted plane: captured DOM, mock data, a 3D camera with depth of field, rendered frame by frame.](https://github.com/pritamux/ui-perspective-shots)
 - [pithings/unkernel - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.](https://github.com/pithings/unkernel)
 - [fzakaria/tabernetes - A Kubernetes cluster whose nodes are browser tabs](https://github.com/fzakaria/tabernetes)
 - [fzakaria/tabc - An OCI runtime that runs each container in a browser tab.](https://github.com/fzakaria/tabc)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [wrong-nebula/radiant - Zero-shot, zero-bake real-time multi-bounce Global Illumination for Three.js 0.187.0 WebGPU + TSL (13 MB FP16 SE(3) Form-Factor Transformer)](https://github.com/wrong-nebula/radiant)
 - [huangserva/manhattan-free-roam - Midtown Manhattan you can walk, drive and fly through in the browser (Three.js + OpenStreetMap), plus the Blender pipeline that rendered it as a 60-second 2K film.](https://github.com/huangserva/manhattan-free-roam)
 - [hxtnv/citygen - Procedural town and city generator for three.js: street networks, junctions, sidewalks, lane markings, blocks and buildings from one seed. No assets.](https://github.com/hxtnv/citygen)
-- [joshwcomeau/button-sounds](https://github.com/joshwcomeau/button-sounds)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
