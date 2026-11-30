@@ -27,12 +27,13 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [rawprogress/fable-cities - A Cities: Skylines-class city builder running in the browser, built in Three.js by AI agents. Code ships when it's finished.](https://github.com/rawprogress/fable-cities)
 - [pritamux/ui-perspective-shots - An agent skill for launch videos and stills of a product's real UI on a tilted plane: captured DOM, mock data, a 3D camera with depth of field, rendered frame by frame.](https://github.com/pritamux/ui-perspective-shots)
 - [pithings/unkernel - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.](https://github.com/pithings/unkernel)
 - [fzakaria/tabernetes - A Kubernetes cluster whose nodes are browser tabs](https://github.com/fzakaria/tabernetes)
 - [fzakaria/tabc - An OCI runtime that runs each container in a browser tab.](https://github.com/fzakaria/tabc)
 - [imagescript/ImageScript - Pure TypeScript image processing that runs everywhere](https://github.com/imagescript/ImageScript)
-- [nexu-io/opengame - The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.](https://github.com/nexu-io/opengame)
+- [nexu-io/opengame - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D games, playable ads & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.](https://github.com/nexu-io/opengame)
 - [SamuelZ12/research-sources - Lets AI agents read what web search misses on X, Reddit and more](https://github.com/SamuelZ12/research-sources)
 - [ArthurHeitmann/arctic_shift - Making Reddit data accessible to researchers, moderators and everyone else.  Interact with the data through large dumps, an API or web interface.](https://github.com/ArthurHeitmann/arctic_shift)
 - [context-dot-dev/rusteerio - Cheerio-compatible HTML/XML processing powered by Rust, with configurable parallel extraction. Built by context.dev.](https://github.com/context-dot-dev/rusteerio)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [cursor/plugins - Cursor plugin specification and official plugins](https://github.com/cursor/plugins)
 - [wrong-nebula/radiant - Zero-shot, zero-bake real-time multi-bounce Global Illumination for Three.js 0.187.0 WebGPU + TSL (13 MB FP16 SE(3) Form-Factor Transformer)](https://github.com/wrong-nebula/radiant)
 - [huangserva/manhattan-free-roam - Midtown Manhattan you can walk, drive and fly through in the browser (Three.js + OpenStreetMap), plus the Blender pipeline that rendered it as a 60-second 2K film.](https://github.com/huangserva/manhattan-free-roam)
-- [hxtnv/citygen - Procedural town and city generator for three.js: street networks, junctions, sidewalks, lane markings, blocks and buildings from one seed. No assets.](https://github.com/hxtnv/citygen)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
