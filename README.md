@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [bertt/3dtilesrenderer-styling-plugin](https://github.com/bertt/3dtilesrenderer-styling-plugin)
 - [MustafaNatur/blueprint - Turn your app icon into a blueprint version, like Xcode's icon, for your debug builds](https://github.com/MustafaNatur/blueprint)
 - [rawprogress/fable-cities - A Cities: Skylines-class city builder running in the browser, built in Three.js by AI agents. Code ships when it's finished.](https://github.com/rawprogress/fable-cities)
 - [pritamux/ui-perspective-shots - An agent skill for launch videos and stills of a product's real UI on a tilted plane: captured DOM, mock data, a 3D camera with depth of field, rendered frame by frame.](https://github.com/pritamux/ui-perspective-shots)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [anomalyco/opencode-rune - OpenCode (Rune) desktop client and embeddable Rune session crates](https://github.com/anomalyco/opencode-rune)
 - [anomalyco/rune - Rune: Native UI framework](https://github.com/anomalyco/rune)
 - [cursor/plugins - Cursor plugin specification and official plugins](https://github.com/cursor/plugins)
-- [wrong-nebula/radiant - Zero-shot, zero-bake real-time multi-bounce Global Illumination for Three.js 0.187.0 WebGPU + TSL (13 MB FP16 SE(3) Form-Factor Transformer)](https://github.com/wrong-nebula/radiant)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
