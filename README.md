@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [1000Pro-1997/Chickxel](https://github.com/1000Pro-1997/Chickxel)
 - [antfu/img-auto-parallax - An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.](https://github.com/antfu/img-auto-parallax)
 - [bertt/3dtilesrenderer-styling-plugin](https://github.com/bertt/3dtilesrenderer-styling-plugin)
 - [MustafaNatur/blueprint - Turn your app icon into a blueprint version, like Xcode's icon, for your debug builds](https://github.com/MustafaNatur/blueprint)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [ArthurHeitmann/arctic_shift - Making Reddit data accessible to researchers, moderators and everyone else.  Interact with the data through large dumps, an API or web interface.](https://github.com/ArthurHeitmann/arctic_shift)
 - [context-dot-dev/rusteerio - Cheerio-compatible HTML/XML processing powered by Rust, with configurable parallel extraction. Built by context.dev.](https://github.com/context-dot-dev/rusteerio)
 - [anomalyco/opencode-rune - OpenCode (Rune) desktop client and embeddable Rune session crates](https://github.com/anomalyco/opencode-rune)
-- [anomalyco/rune - Rune: Native UI framework](https://github.com/anomalyco/rune)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
