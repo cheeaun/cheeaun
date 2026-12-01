@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [antfu/img-auto-parallax - A drop-in <img> that brings any photo to life, right on the device](https://github.com/antfu/img-auto-parallax)
 - [bertt/3dtilesrenderer-styling-plugin](https://github.com/bertt/3dtilesrenderer-styling-plugin)
 - [MustafaNatur/blueprint - Turn your app icon into a blueprint version, like Xcode's icon, for your debug builds](https://github.com/MustafaNatur/blueprint)
 - [rawprogress/fable-cities - A Cities: Skylines-class city builder running in the browser, built in Three.js by AI agents. Code ships when it's finished.](https://github.com/rawprogress/fable-cities)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [context-dot-dev/rusteerio - Cheerio-compatible HTML/XML processing powered by Rust, with configurable parallel extraction. Built by context.dev.](https://github.com/context-dot-dev/rusteerio)
 - [anomalyco/opencode-rune - OpenCode (Rune) desktop client and embeddable Rune session crates](https://github.com/anomalyco/opencode-rune)
 - [anomalyco/rune - Rune: Native UI framework](https://github.com/anomalyco/rune)
-- [cursor/plugins - Cursor plugin specification and official plugins](https://github.com/cursor/plugins)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
