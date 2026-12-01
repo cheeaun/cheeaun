@@ -27,7 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
-- [antfu/img-auto-parallax - A drop-in <img> that brings any photo to life, right on the device](https://github.com/antfu/img-auto-parallax)
+- [antfu/img-auto-parallax - An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.](https://github.com/antfu/img-auto-parallax)
 - [bertt/3dtilesrenderer-styling-plugin](https://github.com/bertt/3dtilesrenderer-styling-plugin)
 - [MustafaNatur/blueprint - Turn your app icon into a blueprint version, like Xcode's icon, for your debug builds](https://github.com/MustafaNatur/blueprint)
 - [rawprogress/fable-cities - A Cities: Skylines-class city builder running in the browser, built in Three.js by AI agents. Code ships when it's finished.](https://github.com/rawprogress/fable-cities)
