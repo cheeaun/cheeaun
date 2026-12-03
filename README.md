@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server](https://github.com/wrong-nebula/forma)
 - [anomalyco/openmono - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.](https://github.com/anomalyco/openmono)
 - [xiaomi-research/xiaomi-lens-0 - Xiaomi-Lens-0 [Technical Report] Locate, Segment, and Reason.](https://github.com/xiaomi-research/xiaomi-lens-0)
 - [1000Pro-1997/Chickxel](https://github.com/1000Pro-1997/Chickxel)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [imagescript/ImageScript - Pure TypeScript image processing that runs everywhere](https://github.com/imagescript/ImageScript)
 - [nexu-io/opengame - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).](https://github.com/nexu-io/opengame)
 - [SamuelZ12/research-sources - Lets AI agents read what web search misses on X, Reddit and more](https://github.com/SamuelZ12/research-sources)
-- [ArthurHeitmann/arctic_shift - Making Reddit data accessible to researchers, moderators and everyone else.  Interact with the data through large dumps, an API or web interface.](https://github.com/ArthurHeitmann/arctic_shift)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
