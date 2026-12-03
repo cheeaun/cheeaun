@@ -27,6 +27,8 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [thesysdev/openui - The Open Standard for Generative UI](https://github.com/thesysdev/openui)
+- [AminBlg/SimpleEnglish - Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical](https://github.com/AminBlg/SimpleEnglish)
 - [wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server](https://github.com/wrong-nebula/forma)
 - [anomalyco/openmono - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.](https://github.com/anomalyco/openmono)
 - [xiaomi-research/xiaomi-lens-0 - Xiaomi-Lens-0 [Technical Report] Locate, Segment, and Reason.](https://github.com/xiaomi-research/xiaomi-lens-0)
@@ -40,8 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [fzakaria/tabernetes - A Kubernetes cluster whose nodes are browser tabs](https://github.com/fzakaria/tabernetes)
 - [fzakaria/tabc - An OCI runtime that runs each container in a browser tab.](https://github.com/fzakaria/tabc)
 - [imagescript/ImageScript - Pure TypeScript image processing that runs everywhere](https://github.com/imagescript/ImageScript)
-- [nexu-io/opengame - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).](https://github.com/nexu-io/opengame)
-- [SamuelZ12/research-sources - Lets AI agents read what web search misses on X, Reddit and more](https://github.com/SamuelZ12/research-sources)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
