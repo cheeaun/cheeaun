@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [missingems/next-stop - Support and privacy policy for Next Stop, the Singapore bus app](https://github.com/missingems/next-stop)
 - [thesysdev/openui - The Open Standard for Generative UI](https://github.com/thesysdev/openui)
 - [AminBlg/SimpleEnglish - Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical](https://github.com/AminBlg/SimpleEnglish)
 - [wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server](https://github.com/wrong-nebula/forma)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [pithings/unkernel - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.](https://github.com/pithings/unkernel)
 - [fzakaria/tabernetes - A Kubernetes cluster whose nodes are browser tabs](https://github.com/fzakaria/tabernetes)
 - [fzakaria/tabc - An OCI runtime that runs each container in a browser tab.](https://github.com/fzakaria/tabc)
-- [imagescript/ImageScript - Pure TypeScript image processing that runs everywhere](https://github.com/imagescript/ImageScript)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
