@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [welcome-to-the-sunny-side/misa77 - A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd, at better ratios.](https://github.com/welcome-to-the-sunny-side/misa77)
 - [missingems/next-stop - Support and privacy policy for Next Stop, the Singapore bus app](https://github.com/missingems/next-stop)
 - [thesysdev/openui - The Open Standard for Generative UI](https://github.com/thesysdev/openui)
 - [AminBlg/SimpleEnglish - Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical](https://github.com/AminBlg/SimpleEnglish)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [pritamux/ui-perspective-shots - An agent skill for launch videos and stills of a product's real UI on a tilted plane: captured DOM, mock data, a 3D camera with depth of field, rendered frame by frame.](https://github.com/pritamux/ui-perspective-shots)
 - [pithings/unkernel - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.](https://github.com/pithings/unkernel)
 - [fzakaria/tabernetes - A Kubernetes cluster whose nodes are browser tabs](https://github.com/fzakaria/tabernetes)
-- [fzakaria/tabc - An OCI runtime that runs each container in a browser tab.](https://github.com/fzakaria/tabc)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
