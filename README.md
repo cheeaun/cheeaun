@@ -27,7 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
-- [welcome-to-the-sunny-side/misa77 - A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd, at better ratios.](https://github.com/welcome-to-the-sunny-side/misa77)
+- [welcome-to-the-sunny-side/misa77 - A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd at equivalent ratios.](https://github.com/welcome-to-the-sunny-side/misa77)
 - [missingems/next-stop - Support and privacy policy for Next Stop, the Singapore bus app](https://github.com/missingems/next-stop)
 - [thesysdev/openui - The Open Standard for Generative UI](https://github.com/thesysdev/openui)
 - [AminBlg/SimpleEnglish - Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical](https://github.com/AminBlg/SimpleEnglish)
