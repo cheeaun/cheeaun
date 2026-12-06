@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [ibelick/skills - Making things with agents.](https://github.com/ibelick/skills)
 - [baidu/Unlimited-SVG - Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything](https://github.com/baidu/Unlimited-SVG)
 - [vercel-labs/tui - Fast terminal apps in TypeScript, compiled to native](https://github.com/vercel-labs/tui)
 - [welcome-to-the-sunny-side/misa77 - A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd at equivalent ratios.](https://github.com/welcome-to-the-sunny-side/misa77)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [bertt/3dtilesrenderer-styling-plugin](https://github.com/bertt/3dtilesrenderer-styling-plugin)
 - [MustafaNatur/blueprint - Turn your app icon into a blueprint version, like Xcode's icon, for your debug builds](https://github.com/MustafaNatur/blueprint)
 - [rawprogress/fable-cities - A Cities: Skylines-class city builder running in the browser, built in Three.js by AI agents. Code ships when it's finished.](https://github.com/rawprogress/fable-cities)
-- [pritamux/ui-perspective-shots - An agent skill for launch videos and stills of a product's real UI on a tilted plane: captured DOM, mock data, a 3D camera with depth of field, rendered frame by frame.](https://github.com/pritamux/ui-perspective-shots)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
