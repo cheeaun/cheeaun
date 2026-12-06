@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [versatiles-org/versatiles-studio - Cross-platform desktop application for opening, inspecting, styling and converting map tiles.](https://github.com/versatiles-org/versatiles-studio)
 - [ibelick/skills - Making things with agents.](https://github.com/ibelick/skills)
 - [baidu/Unlimited-SVG - Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything](https://github.com/baidu/Unlimited-SVG)
 - [vercel-labs/tui - Fast terminal apps in TypeScript, compiled to native](https://github.com/vercel-labs/tui)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [antfu/img-auto-parallax - An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.](https://github.com/antfu/img-auto-parallax)
 - [bertt/3dtilesrenderer-styling-plugin](https://github.com/bertt/3dtilesrenderer-styling-plugin)
 - [MustafaNatur/blueprint - Turn your app icon into a blueprint version, like Xcode's icon, for your debug builds](https://github.com/MustafaNatur/blueprint)
-- [rawprogress/fable-cities - A Cities: Skylines-class city builder running in the browser, built in Three.js by AI agents. Code ships when it's finished.](https://github.com/rawprogress/fable-cities)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
