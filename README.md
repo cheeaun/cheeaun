@@ -36,7 +36,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [missingems/next-stop - Support and privacy policy for Next Stop, the Singapore bus app](https://github.com/missingems/next-stop)
 - [thesysdev/openui - The Open Standard for Generative UI](https://github.com/thesysdev/openui)
 - [AminBlg/SimpleEnglish - Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical](https://github.com/AminBlg/SimpleEnglish)
-- [wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server](https://github.com/wrong-nebula/forma)
+- [wrong-nebula/sculta - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server](https://github.com/wrong-nebula/sculta)
 - [anomalyco/openmono - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.](https://github.com/anomalyco/openmono)
 - [xiaomi-research/xiaomi-lens-0 - Xiaomi-Lens-0 [Technical Report] Locate, Segment, and Reason.](https://github.com/xiaomi-research/xiaomi-lens-0)
 - [1000Pro-1997/Chickxel - Pixel-art editor for games (Unity 2D): PNG sprite sheets with Unity .meta, animation, effects. Windows, macOS, Linux.](https://github.com/1000Pro-1997/Chickxel)
