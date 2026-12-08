@@ -28,7 +28,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 
 <!-- starred repos start -->
 - [karlseguin/facetdb - An embedded database for faceted search](https://github.com/karlseguin/facetdb)
-- [LewisOrton/tailremote - 0.5 MB native remote desktop host for macOS & Windows over Tailscale, LAN, or WireGuard. View in any browser, no client app.](https://github.com/LewisOrton/tailremote)
+- [LewisOrton/tailremote - 0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale.](https://github.com/LewisOrton/tailremote)
 - [danielwh2/sprite-stacking - Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.](https://github.com/danielwh2/sprite-stacking)
 - [versatiles-org/versatiles-studio - Cross-platform desktop application for opening, inspecting, styling and converting map tiles.](https://github.com/versatiles-org/versatiles-studio)
 - [ibelick/skills - Making things with agents.](https://github.com/ibelick/skills)
@@ -38,7 +38,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [missingems/next-stop - Support and privacy policy for Next Stop, the Singapore bus app](https://github.com/missingems/next-stop)
 - [thesysdev/openui - The Open Standard for Generative UI](https://github.com/thesysdev/openui)
 - [AminBlg/SimpleEnglish - Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical](https://github.com/AminBlg/SimpleEnglish)
-- [wrong-nebula/sculta - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server](https://github.com/wrong-nebula/sculta)
+- [wrong-nebula/sculta - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server](https://github.com/wrong-nebula/sculta)
 - [anomalyco/openmono - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.](https://github.com/anomalyco/openmono)
 - [xiaomi-research/xiaomi-lens-0 - Xiaomi-Lens-0 [Technical Report] Locate, Segment, and Reason.](https://github.com/xiaomi-research/xiaomi-lens-0)
 - [1000Pro-1997/Chickxel - Pixel-art editor for games (Unity 2D): PNG sprite sheets with Unity .meta, animation, effects. Windows, macOS, Linux.](https://github.com/1000Pro-1997/Chickxel)
