@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [tmarkovski/roga - Rather Opinionated Git App. A fast, native Git client for macOS, written in Swift.](https://github.com/tmarkovski/roga)
 - [argyleink/anchored-auto-layout](https://github.com/argyleink/anchored-auto-layout)
 - [marselnenaj/tachyon - A world geocoder in a single Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.](https://github.com/marselnenaj/tachyon)
 - [karlseguin/facetdb - An embedded database for faceted search](https://github.com/karlseguin/facetdb)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [thesysdev/openui - The Open Standard for Generative UI](https://github.com/thesysdev/openui)
 - [AminBlg/SimpleEnglish - Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical](https://github.com/AminBlg/SimpleEnglish)
 - [wrong-nebula/sculta - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server](https://github.com/wrong-nebula/sculta)
-- [anomalyco/openmono - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.](https://github.com/anomalyco/openmono)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
