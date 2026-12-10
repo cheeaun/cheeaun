@@ -27,6 +27,9 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [jub0t/Concat - The open-source CapCut alternative (with MCP).](https://github.com/jub0t/Concat)
+- [x3dom/x3dom - X3DOM. A framework for integrating and manipulating X3D scenes as HTML5/DOM elements.](https://github.com/x3dom/x3dom)
+- [mapricothq/mapricot-js - Official JavaScript and TypeScript client for the Mapricot API: geocoding, places, routing, and IP geolocation.](https://github.com/mapricothq/mapricot-js)
 - [tmarkovski/roga - Rather Opinionated Git App. A fast, native Git client for macOS, written in Swift.](https://github.com/tmarkovski/roga)
 - [argyleink/anchored-auto-layout](https://github.com/argyleink/anchored-auto-layout)
 - [marselnenaj/tachyon - A world geocoder in a single Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.](https://github.com/marselnenaj/tachyon)
@@ -39,9 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [vercel-labs/tui - Fast terminal apps in TypeScript, compiled to native](https://github.com/vercel-labs/tui)
 - [welcome-to-the-sunny-side/misa77 - A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd at equivalent ratios.](https://github.com/welcome-to-the-sunny-side/misa77)
 - [missingems/next-stop - Support and privacy policy for Next Stop, the Singapore bus app](https://github.com/missingems/next-stop)
-- [thesysdev/openui - The Open Standard for Generative UI](https://github.com/thesysdev/openui)
-- [AminBlg/SimpleEnglish - Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical](https://github.com/AminBlg/SimpleEnglish)
-- [wrong-nebula/sculta - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server](https://github.com/wrong-nebula/sculta)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
