@@ -27,6 +27,8 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [d3xvn/isobar - A 3.4M-parameter transformer weather forecaster that beats ClimaX at 5.625°, trained on a MacBook](https://github.com/d3xvn/isobar)
+- [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
 - [jub0t/Concat - The open-source CapCut alternative (with MCP).](https://github.com/jub0t/Concat)
 - [x3dom/x3dom - X3DOM. A framework for integrating and manipulating X3D scenes as HTML5/DOM elements.](https://github.com/x3dom/x3dom)
 - [mapricothq/mapricot-js - Official JavaScript and TypeScript client for the Mapricot API: geocoding, places, routing, and IP geolocation.](https://github.com/mapricothq/mapricot-js)
@@ -40,8 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [ibelick/skills - Making things with agents.](https://github.com/ibelick/skills)
 - [baidu/Unlimited-SVG - Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything](https://github.com/baidu/Unlimited-SVG)
 - [vercel-labs/tui - Fast terminal apps in TypeScript, compiled to native](https://github.com/vercel-labs/tui)
-- [welcome-to-the-sunny-side/misa77 - A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd at equivalent ratios.](https://github.com/welcome-to-the-sunny-side/misa77)
-- [missingems/next-stop - Support and privacy policy for Next Stop, the Singapore bus app](https://github.com/missingems/next-stop)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
