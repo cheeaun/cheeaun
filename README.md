@@ -27,6 +27,8 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [argyleink/anchored-auto-layout](https://github.com/argyleink/anchored-auto-layout)
+- [marselnenaj/tachyon - A world geocoder in a single Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.](https://github.com/marselnenaj/tachyon)
 - [karlseguin/facetdb - An embedded database for faceted search](https://github.com/karlseguin/facetdb)
 - [LewisOrton/tailremote - 0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale.](https://github.com/LewisOrton/tailremote)
 - [danielwh2/sprite-stacking - Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.](https://github.com/danielwh2/sprite-stacking)
@@ -40,8 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [AminBlg/SimpleEnglish - Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical](https://github.com/AminBlg/SimpleEnglish)
 - [wrong-nebula/sculta - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server](https://github.com/wrong-nebula/sculta)
 - [anomalyco/openmono - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.](https://github.com/anomalyco/openmono)
-- [xiaomi-research/xiaomi-lens-0 - Xiaomi-Lens-0 [Technical Report] Locate, Segment, and Reason.](https://github.com/xiaomi-research/xiaomi-lens-0)
-- [1000Pro-1997/Chickxel - Pixel-art editor for games (Unity 2D): PNG sprite sheets with Unity .meta, animation, effects. Windows, macOS, Linux.](https://github.com/1000Pro-1997/Chickxel)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
