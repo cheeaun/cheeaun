@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [anshpay/simbox - Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.](https://github.com/anshpay/simbox)
 - [d3xvn/isobar - A 3.4M-parameter transformer weather forecaster that beats ClimaX at 5.625°, trained on a MacBook](https://github.com/d3xvn/isobar)
 - [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
 - [jub0t/Concat - The open-source CapCut alternative (with MCP).](https://github.com/jub0t/Concat)
@@ -34,14 +35,13 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [mapricothq/mapricot-js - Official JavaScript and TypeScript client for the Mapricot API: geocoding, places, routing, and IP geolocation.](https://github.com/mapricothq/mapricot-js)
 - [tmarkovski/roga - Rather Opinionated Git App. A fast, native Git client for macOS, written in Swift.](https://github.com/tmarkovski/roga)
 - [argyleink/anchored-auto-layout](https://github.com/argyleink/anchored-auto-layout)
-- [marselnenaj/tachyon - A world geocoder in a single Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.](https://github.com/marselnenaj/tachyon)
+- [marselnenaj/tachyon - A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.](https://github.com/marselnenaj/tachyon)
 - [karlseguin/facetdb - An embedded database for faceted search](https://github.com/karlseguin/facetdb)
 - [LewisOrton/tailremote - 0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale.](https://github.com/LewisOrton/tailremote)
 - [danielwh2/sprite-stacking - Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.](https://github.com/danielwh2/sprite-stacking)
 - [versatiles-org/versatiles-studio - Cross-platform desktop application for opening, inspecting, styling and converting map tiles.](https://github.com/versatiles-org/versatiles-studio)
 - [ibelick/skills - Making things with agents.](https://github.com/ibelick/skills)
 - [baidu/Unlimited-SVG - Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything](https://github.com/baidu/Unlimited-SVG)
-- [vercel-labs/tui - Fast terminal apps in TypeScript, compiled to native](https://github.com/vercel-labs/tui)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
