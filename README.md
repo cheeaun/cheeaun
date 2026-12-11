@@ -28,7 +28,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 
 <!-- starred repos start -->
 - [project-oxreact/oxreact - Run your React app as a native desktop app. No WebView, no bundled browser.](https://github.com/project-oxreact/oxreact)
-- [anshpay/simbox - Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.](https://github.com/anshpay/simbox)
+- [anshpay/simbox - Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.](https://github.com/anshpay/simbox)
 - [d3xvn/isobar - A 3.4M-parameter transformer weather forecaster that beats ClimaX at 5.625°, trained on a MacBook](https://github.com/d3xvn/isobar)
 - [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
 - [jub0t/Concat - The open-source CapCut alternative (with MCP).](https://github.com/jub0t/Concat)
