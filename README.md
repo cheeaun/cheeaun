@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [project-oxreact/oxreact - Run your React app as a native desktop app. No WebView, no bundled browser.](https://github.com/project-oxreact/oxreact)
 - [anshpay/simbox - Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.](https://github.com/anshpay/simbox)
 - [d3xvn/isobar - A 3.4M-parameter transformer weather forecaster that beats ClimaX at 5.625°, trained on a MacBook](https://github.com/d3xvn/isobar)
 - [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [danielwh2/sprite-stacking - Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.](https://github.com/danielwh2/sprite-stacking)
 - [versatiles-org/versatiles-studio - Cross-platform desktop application for opening, inspecting, styling and converting map tiles.](https://github.com/versatiles-org/versatiles-studio)
 - [ibelick/skills - Making things with agents.](https://github.com/ibelick/skills)
-- [baidu/Unlimited-SVG - Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything](https://github.com/baidu/Unlimited-SVG)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
