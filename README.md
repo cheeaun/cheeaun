@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [ownerofglory/transport-simulator - Transit Simulator lets you explore and drive subway, buses, trams, and trains across multiple cities in your browser. It combines GTFS routes, 3D city scenery, terrain relief, dynamic weather, and live public transport tracking in Stuttgart](https://github.com/ownerofglory/transport-simulator)
 - [project-oxreact/oxreact - Run your React app as a native desktop app. No WebView, no bundled browser.](https://github.com/project-oxreact/oxreact)
 - [anshpay/simbox - Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.](https://github.com/anshpay/simbox)
 - [d3xvn/isobar - A 3.4M-parameter transformer weather forecaster that beats ClimaX at 5.625°, trained on a MacBook](https://github.com/d3xvn/isobar)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [LewisOrton/tailremote - 0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale.](https://github.com/LewisOrton/tailremote)
 - [danielwh2/sprite-stacking - Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.](https://github.com/danielwh2/sprite-stacking)
 - [versatiles-org/versatiles-studio - Cross-platform desktop application for opening, inspecting, styling and converting map tiles.](https://github.com/versatiles-org/versatiles-studio)
-- [ibelick/skills - Making things with agents.](https://github.com/ibelick/skills)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
