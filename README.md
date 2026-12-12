@@ -39,7 +39,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [argyleink/anchored-auto-layout](https://github.com/argyleink/anchored-auto-layout)
 - [marselnenaj/tachyon - A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.](https://github.com/marselnenaj/tachyon)
 - [karlseguin/facetdb - An embedded database for faceted search](https://github.com/karlseguin/facetdb)
-- [LewisOrton/tailremote - 0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale.](https://github.com/LewisOrton/tailremote)
+- [LewisOrton/tailremote - 0.5 MB native remote desktop (win+mac+omarchy), ultra-low-latency, butter smooth, built on Tailscale.](https://github.com/LewisOrton/tailremote)
 - [danielwh2/sprite-stacking - Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.](https://github.com/danielwh2/sprite-stacking)
 - [versatiles-org/versatiles-studio - Cross-platform desktop application for opening, inspecting, styling and converting map tiles.](https://github.com/versatiles-org/versatiles-studio)
 <!-- starred repos end -->
