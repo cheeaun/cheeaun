@@ -27,6 +27,8 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [josepires-dev/vsrustium-1.148.0.4](https://github.com/josepires-dev/vsrustium-1.148.0.4)
+- [H4D3ZS/vscodium-rust](https://github.com/H4D3ZS/vscodium-rust)
 - [ownerofglory/transport-simulator - Transit Simulator lets you explore and drive subway, buses, trams, and trains across multiple cities in your browser. It combines GTFS routes, 3D city scenery, terrain relief, dynamic weather, and live public transport tracking in Stuttgart](https://github.com/ownerofglory/transport-simulator)
 - [project-oxreact/oxreact - Run your React app as a native desktop app. No WebView, no bundled browser.](https://github.com/project-oxreact/oxreact)
 - [anshpay/simbox - Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.](https://github.com/anshpay/simbox)
@@ -40,8 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [marselnenaj/tachyon - A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.](https://github.com/marselnenaj/tachyon)
 - [karlseguin/facetdb - An embedded database for faceted search](https://github.com/karlseguin/facetdb)
 - [LewisOrton/tailremote - 0.5 MB native remote desktop (win+mac+omarchy), ultra-low-latency, butter smooth, built on Tailscale.](https://github.com/LewisOrton/tailremote)
-- [danielwh2/sprite-stacking - Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.](https://github.com/danielwh2/sprite-stacking)
-- [versatiles-org/versatiles-studio - Cross-platform desktop application for opening, inspecting, styling and converting map tiles.](https://github.com/versatiles-org/versatiles-studio)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
