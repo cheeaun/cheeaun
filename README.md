@@ -27,6 +27,8 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [floor/vlist - Accessible, batteries-included ultra efficient virtual list for every framework. Zero deps, 10 KB](https://github.com/floor/vlist)
+- [artembobkin/ImmersiveMapWeb - ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly](https://github.com/artembobkin/ImmersiveMapWeb)
 - [josepires-dev/vsrustium-1.148.0.4](https://github.com/josepires-dev/vsrustium-1.148.0.4)
 - [H4D3ZS/vscodium-rust](https://github.com/H4D3ZS/vscodium-rust)
 - [ownerofglory/transport-simulator - Transit Simulator lets you explore and drive subway, buses, trams, and trains across multiple cities in your browser. It combines GTFS routes, 3D city scenery, terrain relief, dynamic weather, and live public transport tracking in Stuttgart](https://github.com/ownerofglory/transport-simulator)
@@ -40,8 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [tmarkovski/roga - Rather Opinionated Git App. A fast, native Git client for macOS, written in Swift.](https://github.com/tmarkovski/roga)
 - [argyleink/anchored-auto-layout](https://github.com/argyleink/anchored-auto-layout)
 - [marselnenaj/tachyon - A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.](https://github.com/marselnenaj/tachyon)
-- [karlseguin/facetdb - An embedded database for faceted search](https://github.com/karlseguin/facetdb)
-- [LewisOrton/tailremote - 0.5 MB native remote desktop (win+mac+omarchy), ultra-low-latency, butter smooth, built on Tailscale.](https://github.com/LewisOrton/tailremote)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
