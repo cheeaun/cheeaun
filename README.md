@@ -27,6 +27,8 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [rokartur/rscode - Visual Studio Code, rebuilt in Rust](https://github.com/rokartur/rscode)
+- [Simpleyyt/Anside - Run Android apps natively on Apple Silicon Macs — no emulator, no VM, no Linux kernel. Each app is a real Mac window with IME, clipboard, notifications and drag & drop.](https://github.com/Simpleyyt/Anside)
 - [oneplus7profan-jpg/tokyo-subway-simulator - Ride or drive all 13 Tokyo subway lines in your browser. Unofficial Three.js simulator with fictional railway brands and real geographic data.](https://github.com/oneplus7profan-jpg/tokyo-subway-simulator)
 - [floor/vlist - Accessible, batteries-included ultra efficient virtual list for every framework. Zero deps, 10 KB](https://github.com/floor/vlist)
 - [artembobkin/ImmersiveMapWeb - ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly](https://github.com/artembobkin/ImmersiveMapWeb)
@@ -40,8 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [jub0t/Concat - The open-source CapCut alternative (with MCP).](https://github.com/jub0t/Concat)
 - [x3dom/x3dom - X3DOM. A framework for integrating and manipulating X3D scenes as HTML5/DOM elements.](https://github.com/x3dom/x3dom)
 - [mapricothq/mapricot-js - Official JavaScript and TypeScript client for the Mapricot API: geocoding, places, routing, and IP geolocation.](https://github.com/mapricothq/mapricot-js)
-- [tmarkovski/roga - Rather Opinionated Git App. A fast, native Git client for macOS, written in Swift.](https://github.com/tmarkovski/roga)
-- [argyleink/anchored-auto-layout](https://github.com/argyleink/anchored-auto-layout)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
