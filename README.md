@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [lovisdotio/cloud-lab - Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.](https://github.com/lovisdotio/cloud-lab)
 - [w3c/ift-encoder - A web fonts IFT encoder implementation](https://github.com/w3c/ift-encoder)
 - [anaclumos/sunghyun-sans](https://github.com/anaclumos/sunghyun-sans)
 - [norio/tokyo-platform - Walk through Kōenji Station, Tokyo, in 2026 and 2126. A first-person Three.js experience.](https://github.com/norio/tokyo-platform)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [anshpay/simbox - Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.](https://github.com/anshpay/simbox)
 - [d3xvn/isobar - A 3.4M-parameter transformer weather forecaster that beats ClimaX at 5.625°, trained on a MacBook](https://github.com/d3xvn/isobar)
 - [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
-- [jub0t/Concat - The open-source CapCut alternative (with MCP).](https://github.com/jub0t/Concat)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
