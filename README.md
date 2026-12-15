@@ -41,7 +41,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [H4D3ZS/vscodium-rust](https://github.com/H4D3ZS/vscodium-rust)
 - [ownerofglory/transport-simulator - Transit Simulator lets you explore and drive subway, buses, trams, and trains across multiple cities in your browser. It combines GTFS routes, 3D city scenery, terrain relief, dynamic weather, and live public transport tracking in Stuttgart](https://github.com/ownerofglory/transport-simulator)
 - [project-oxreact/oxreact - Run your React app as a native desktop app. No WebView, no bundled browser.](https://github.com/project-oxreact/oxreact)
-- [anshpay/simbox - Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.](https://github.com/anshpay/simbox)
+- [anshpay/simbox - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.](https://github.com/anshpay/simbox)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
