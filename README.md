@@ -37,11 +37,11 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [oneplus7profan-jpg/tokyo-subway-simulator - Ride or drive all 13 Tokyo subway lines in your browser. Unofficial Three.js simulator with fictional railway brands and real geographic data.](https://github.com/oneplus7profan-jpg/tokyo-subway-simulator)
 - [floor/vlist - Accessible, batteries-included ultra efficient virtual list for every framework. Zero deps, 10 KB](https://github.com/floor/vlist)
 - [artembobkin/ImmersiveMapWeb - ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly](https://github.com/artembobkin/ImmersiveMapWeb)
-- [josepires-dev/vsrustium-1.148.0.4](https://github.com/josepires-dev/vsrustium-1.148.0.4)
 - [H4D3ZS/vscodium-rust](https://github.com/H4D3ZS/vscodium-rust)
 - [ownerofglory/transport-simulator - Transit Simulator lets you explore and drive subway, buses, trams, and trains across multiple cities in your browser. It combines GTFS routes, 3D city scenery, terrain relief, dynamic weather, and live public transport tracking in Stuttgart](https://github.com/ownerofglory/transport-simulator)
 - [project-oxreact/oxreact - Run your React app as a native desktop app. No WebView, no bundled browser.](https://github.com/project-oxreact/oxreact)
 - [anshpay/simbox - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.](https://github.com/anshpay/simbox)
+- [d3xvn/isobar - A 3.4M-parameter transformer weather forecaster that beats ClimaX at 5.625°, trained on a MacBook](https://github.com/d3xvn/isobar)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
