@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [FluentRead/FluentRead - An open-source browser extension for bilingual translation. 一款开源的浏览器双语翻译插件。](https://github.com/FluentRead/FluentRead)
 - [DEEIX-AI/Winc - winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.](https://github.com/DEEIX-AI/Winc)
 - [marcoarment/flame - Forecast's modifications to the LAME MP3 encoder](https://github.com/marcoarment/flame)
 - [hunvreus/clackety - Mechanical keyboard sounds for the web. Zero runtime dependencies.](https://github.com/hunvreus/clackety)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [artembobkin/ImmersiveMapWeb - ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly](https://github.com/artembobkin/ImmersiveMapWeb)
 - [H4D3ZS/vscodium-rust](https://github.com/H4D3ZS/vscodium-rust)
 - [ownerofglory/transport-simulator - Transit Simulator lets you explore and drive subway, buses, trams, and trains across multiple cities in your browser. It combines GTFS routes, 3D city scenery, terrain relief, dynamic weather, and live public transport tracking in Stuttgart](https://github.com/ownerofglory/transport-simulator)
-- [project-oxreact/oxreact - Run your React app as a native desktop app. No WebView, no bundled browser.](https://github.com/project-oxreact/oxreact)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
