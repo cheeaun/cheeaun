@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [nkzw-tech/typeahead - An accessible, customizable React typeahead with Unicode-aware search.](https://github.com/nkzw-tech/typeahead)
 - [RustXNG/RustXNG - Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.](https://github.com/RustXNG/RustXNG)
 - [FluentRead/FluentRead - An open-source browser extension for bilingual translation. 一款开源的浏览器双语翻译插件。](https://github.com/FluentRead/FluentRead)
 - [DEEIX-AI/Winc - winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.](https://github.com/DEEIX-AI/Winc)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [oneplus7profan-jpg/tokyo-subway-simulator - Ride or drive all 13 Tokyo subway lines in your browser. Unofficial Three.js simulator with fictional railway brands and real geographic data.](https://github.com/oneplus7profan-jpg/tokyo-subway-simulator)
 - [floor/vlist - Accessible, batteries-included ultra efficient virtual list for every framework. Zero deps, 10 KB](https://github.com/floor/vlist)
 - [artembobkin/ImmersiveMapWeb - ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly](https://github.com/artembobkin/ImmersiveMapWeb)
-- [H4D3ZS/vscodium-rust](https://github.com/H4D3ZS/vscodium-rust)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
