@@ -27,6 +27,8 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [engineersftw/event-paynow - A Telegram bot on Cloudflare Workers that generates SGQR PayNow QR codes for collecting payments, tracks receipts, and supports paybacks.](https://github.com/engineersftw/event-paynow)
+- [ktiays/UiUi - UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web](https://github.com/ktiays/UiUi)
 - [nkzw-tech/typeahead - An accessible, customizable React typeahead with Unicode-aware search.](https://github.com/nkzw-tech/typeahead)
 - [RustXNG/RustXNG - Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.](https://github.com/RustXNG/RustXNG)
 - [FluentRead/FluentRead - An open-source browser extension for bilingual translation. 一款开源的浏览器双语翻译插件。](https://github.com/FluentRead/FluentRead)
@@ -40,8 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [norio/tokyo-platform - Walk through Kōenji Station, Tokyo, in 2026 and 2126. A first-person Three.js experience.](https://github.com/norio/tokyo-platform)
 - [rokartur/rscode - Visual Studio Code, rebuilt in Rust](https://github.com/rokartur/rscode)
 - [oneplus7profan-jpg/tokyo-subway-simulator - Ride or drive all 13 Tokyo subway lines in your browser. Unofficial Three.js simulator with fictional railway brands and real geographic data.](https://github.com/oneplus7profan-jpg/tokyo-subway-simulator)
-- [floor/vlist - Accessible, batteries-included ultra efficient virtual list for every framework. Zero deps, 10 KB](https://github.com/floor/vlist)
-- [artembobkin/ImmersiveMapWeb - ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly](https://github.com/artembobkin/ImmersiveMapWeb)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
