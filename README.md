@@ -27,6 +27,10 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [paulirish/ThousandType - Make long numbers readable: fonts that visually group digits (1234567 → 1_234_567) without changing the text.](https://github.com/paulirish/ThousandType)
+- [paulirish/chromatype - syntax highlighting baked directly into a font, thx to OpenType amazingness](https://github.com/paulirish/chromatype)
+- [davatron5000/microlighter - A zero-dep syntax highlighter that uses the CSS Highlights API](https://github.com/davatron5000/microlighter)
+- [sudo-kw/wasmshake - Zero-dependency WebAssembly tree-shaker in Odin + post-AST TypeScript bundler plugins (Vite/Rollup/Rolldown/esbuild)](https://github.com/sudo-kw/wasmshake)
 - [engineersftw/event-paynow - A Telegram bot on Cloudflare Workers that generates SGQR PayNow QR codes for collecting payments, tracks receipts, and supports paybacks.](https://github.com/engineersftw/event-paynow)
 - [ktiays/UiUi - UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web](https://github.com/ktiays/UiUi)
 - [nkzw-tech/typeahead - An accessible, customizable React typeahead with Unicode-aware search.](https://github.com/nkzw-tech/typeahead)
@@ -38,10 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [cayden970207/nb3-pixel-character-craft - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.](https://github.com/cayden970207/nb3-pixel-character-craft)
 - [lovisdotio/cloud-lab - Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.](https://github.com/lovisdotio/cloud-lab)
 - [w3c/ift-encoder - A web fonts IFT encoder implementation](https://github.com/w3c/ift-encoder)
-- [anaclumos/sunghyun-sans](https://github.com/anaclumos/sunghyun-sans)
-- [norio/tokyo-platform - Walk through Kōenji Station, Tokyo, in 2026 and 2126. A first-person Three.js experience.](https://github.com/norio/tokyo-platform)
-- [rokartur/rscode - Visual Studio Code, rebuilt in Rust](https://github.com/rokartur/rscode)
-- [oneplus7profan-jpg/tokyo-subway-simulator - Ride or drive all 13 Tokyo subway lines in your browser. Unofficial Three.js simulator with fictional railway brands and real geographic data.](https://github.com/oneplus7profan-jpg/tokyo-subway-simulator)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
