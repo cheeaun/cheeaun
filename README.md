@@ -27,6 +27,8 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [AnaArsonist/ruido - A signature sound for every site.](https://github.com/AnaArsonist/ruido)
+- [minpeter/iosmux - Linux-first Apple dev toolkit for coding agents — one MIT Rust binary & MCP server for x86sim, remote xcodebuild, USB/RSD devices, vphone, QA, and shipping.](https://github.com/minpeter/iosmux)
 - [maybepratikk/tonette - Interface sounds for your React app, from one line of code. Tune them while you use it.](https://github.com/maybepratikk/tonette)
 - [context-dot-dev/slopsans - An OpenType font that underlines AI clichés as you type. Try it locally in your browser.](https://github.com/context-dot-dev/slopsans)
 - [paulirish/ThousandType - Make long numbers readable: fonts that visually group digits (1234567 → 1_234_567) without changing the text.](https://github.com/paulirish/ThousandType)
@@ -40,8 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [FluentRead/FluentRead - An open-source browser extension for bilingual translation. 一款开源的浏览器双语翻译插件。](https://github.com/FluentRead/FluentRead)
 - [DEEIX-AI/Winc - winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.](https://github.com/DEEIX-AI/Winc)
 - [marcoarment/flame - Forecast's modifications to the LAME MP3 encoder](https://github.com/marcoarment/flame)
-- [hunvreus/clackety - Mechanical keyboard sounds for the web. Zero runtime dependencies.](https://github.com/hunvreus/clackety)
-- [cayden970207/nb3-pixel-character-craft - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.](https://github.com/cayden970207/nb3-pixel-character-craft)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
