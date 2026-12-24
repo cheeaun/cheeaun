@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [maybepratikk/tonette - Interface sounds for your React app, from one line of code. Tune them while you use it.](https://github.com/maybepratikk/tonette)
 - [context-dot-dev/slopsans - An OpenType font that underlines AI clichés as you type. Try it locally in your browser.](https://github.com/context-dot-dev/slopsans)
 - [paulirish/ThousandType - Make long numbers readable: fonts that visually group digits (1234567 → 1_234_567) without changing the text.](https://github.com/paulirish/ThousandType)
 - [paulirish/chromatype - syntax highlighting baked directly into a font, thx to OpenType amazingness](https://github.com/paulirish/chromatype)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [marcoarment/flame - Forecast's modifications to the LAME MP3 encoder](https://github.com/marcoarment/flame)
 - [hunvreus/clackety - Mechanical keyboard sounds for the web. Zero runtime dependencies.](https://github.com/hunvreus/clackety)
 - [cayden970207/nb3-pixel-character-craft - Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.](https://github.com/cayden970207/nb3-pixel-character-craft)
-- [lovisdotio/cloud-lab - Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.](https://github.com/lovisdotio/cloud-lab)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
