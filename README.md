@@ -27,6 +27,8 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [yunsii/fasttext.wasm.js - Node and Browser env supported WebAssembly version of fastText: Library for efficient text classification and representation learning.](https://github.com/yunsii/fasttext.wasm.js)
+- [surmon-china/text-language-detector - Zero-network text language detector powered by fastText WASM — works as an npm package or Cloudflare Worker RPC.](https://github.com/surmon-china/text-language-detector)
 - [AnaArsonist/ruido - A signature sound for every site.](https://github.com/AnaArsonist/ruido)
 - [minpeter/iosmux - Linux-first Apple dev toolkit for coding agents — one MIT Rust binary & MCP server for x86sim, remote xcodebuild, USB/RSD devices, vphone, QA, and shipping.](https://github.com/minpeter/iosmux)
 - [maybepratikk/tonette - Interface sounds for your React app, from one line of code. Tune them while you use it.](https://github.com/maybepratikk/tonette)
@@ -40,8 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [nkzw-tech/typeahead - An accessible, customizable React typeahead with Unicode-aware search.](https://github.com/nkzw-tech/typeahead)
 - [RustXNG/RustXNG - Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.](https://github.com/RustXNG/RustXNG)
 - [FluentRead/FluentRead - An open-source browser extension for bilingual translation. 一款开源的浏览器双语翻译插件。](https://github.com/FluentRead/FluentRead)
-- [DEEIX-AI/Winc - winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.](https://github.com/DEEIX-AI/Winc)
-- [marcoarment/flame - Forecast's modifications to the LAME MP3 encoder](https://github.com/marcoarment/flame)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
