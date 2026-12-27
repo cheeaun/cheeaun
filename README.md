@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [anomalyco/blood - A stupidly fast language for building anything.](https://github.com/anomalyco/blood)
 - [coworkinc/spamml - Small spam and phishing model for email that runs anywhere JavaScript runs](https://github.com/coworkinc/spamml)
 - [yunsii/fasttext.wasm.js - Node and Browser env supported WebAssembly version of fastText: Library for efficient text classification and representation learning.](https://github.com/yunsii/fasttext.wasm.js)
 - [surmon-china/text-language-detector - Zero-network text language detector powered by fastText WASM — works as an npm package or Cloudflare Worker RPC.](https://github.com/surmon-china/text-language-detector)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [engineersftw/event-paynow - A Telegram bot on Cloudflare Workers that generates SGQR PayNow QR codes for collecting payments, tracks receipts, and supports paybacks.](https://github.com/engineersftw/event-paynow)
 - [ktiays/UiUi - UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web](https://github.com/ktiays/UiUi)
 - [nkzw-tech/typeahead - An accessible, customizable React typeahead with Unicode-aware search.](https://github.com/nkzw-tech/typeahead)
-- [RustXNG/RustXNG - Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.](https://github.com/RustXNG/RustXNG)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
