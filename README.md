@@ -27,6 +27,8 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [aglose/apksim - Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.](https://github.com/aglose/apksim)
+- [kamikaz1k/zeroduck - ZeroDuck — a Linux ARM64 Parquet reader written in zerolang, with DuckDB comparisons and instruction-level proofs. See how it works: https://kamikaz1k.github.io/zeroduck/](https://github.com/kamikaz1k/zeroduck)
 - [anomalyco/blood - A stupidly fast language for building anything.](https://github.com/anomalyco/blood)
 - [coworkinc/spamml - Small spam and phishing model for email that runs anywhere JavaScript runs](https://github.com/coworkinc/spamml)
 - [yunsii/fasttext.wasm.js - Node and Browser env supported WebAssembly version of fastText: Library for efficient text classification and representation learning.](https://github.com/yunsii/fasttext.wasm.js)
@@ -40,8 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [davatron5000/microlighter - A zero-dep syntax highlighter that uses the CSS Highlights API](https://github.com/davatron5000/microlighter)
 - [sudo-kw/wasmshake - Zero-dependency WebAssembly tree-shaker in Odin + post-AST TypeScript bundler plugins (Vite/Rollup/Rolldown/esbuild)](https://github.com/sudo-kw/wasmshake)
 - [engineersftw/event-paynow - A Telegram bot on Cloudflare Workers that generates SGQR PayNow QR codes for collecting payments, tracks receipts, and supports paybacks.](https://github.com/engineersftw/event-paynow)
-- [ktiays/UiUi - UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web](https://github.com/ktiays/UiUi)
-- [nkzw-tech/typeahead - An accessible, customizable React typeahead with Unicode-aware search.](https://github.com/nkzw-tech/typeahead)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
