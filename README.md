@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [satviksinha/sg-mrt - Every MRT and LRT line in Singapore in 3D, at true scale, in the browser. Spotted a mistake at your station? Tell us or fix it.](https://github.com/satviksinha/sg-mrt)
 - [aglose/apksim - Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.](https://github.com/aglose/apksim)
 - [kamikaz1k/zeroduck - ZeroDuck — a Linux ARM64 Parquet reader written in zerolang, with DuckDB comparisons and instruction-level proofs. See how it works: https://kamikaz1k.github.io/zeroduck/](https://github.com/kamikaz1k/zeroduck)
 - [anomalyco/blood - A stupidly fast language for building anything.](https://github.com/anomalyco/blood)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [paulirish/chromatype - syntax highlighting baked directly into a font, thx to OpenType amazingness](https://github.com/paulirish/chromatype)
 - [davatron5000/microlighter - A zero-dep syntax highlighter that uses the CSS Highlights API](https://github.com/davatron5000/microlighter)
 - [sudo-kw/wasmshake - Zero-dependency WebAssembly tree-shaker in Odin + post-AST TypeScript bundler plugins (Vite/Rollup/Rolldown/esbuild)](https://github.com/sudo-kw/wasmshake)
-- [engineersftw/event-paynow - A Telegram bot on Cloudflare Workers that generates SGQR PayNow QR codes for collecting payments, tracks receipts, and supports paybacks.](https://github.com/engineersftw/event-paynow)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
