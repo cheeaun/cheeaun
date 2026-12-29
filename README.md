@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [moinulmoin/oneg](https://github.com/moinulmoin/oneg)
 - [garfield-oo7/fly-around-sg - Walk and fly around Singapore in 3D. A browser game built with Three.js, TypeScript and open map data.](https://github.com/garfield-oo7/fly-around-sg)
 - [vercel-labs/vgpu - Modular cross-runtime WebGPU library for shaders, 3D scenes, GPU tensors, neural networks, and math viz](https://github.com/vercel-labs/vgpu)
 - [gfx-rs/wgpu - A cross-platform, safe, pure-Rust graphics API.](https://github.com/gfx-rs/wgpu)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [AnaArsonist/ruido - A signature sound for every site.](https://github.com/AnaArsonist/ruido)
 - [minpeter/iosmux - Linux-first Apple dev toolkit for coding agents — one MIT Rust binary & MCP server for x86sim, remote xcodebuild, USB/RSD devices, vphone, QA, and shipping.](https://github.com/minpeter/iosmux)
 - [maybepratikk/tonette - Interface sounds for your React app, from one line of code. Tune them while you use it.](https://github.com/maybepratikk/tonette)
-- [context-dot-dev/slopsans - An OpenType font that underlines AI clichés as you type. Try it locally in your browser.](https://github.com/context-dot-dev/slopsans)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
