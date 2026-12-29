@@ -27,6 +27,8 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [vercel-labs/vgpu - Modular cross-runtime WebGPU library for shaders, 3D scenes, GPU tensors, neural networks, and math viz](https://github.com/vercel-labs/vgpu)
+- [gfx-rs/wgpu - A cross-platform, safe, pure-Rust graphics API.](https://github.com/gfx-rs/wgpu)
 - [friendlymatthew/pleasant - iterator based GPU computing](https://github.com/friendlymatthew/pleasant)
 - [satviksinha/sg-mrt - Every MRT and LRT line in Singapore in 3D, at true scale, in the browser. Spotted a mistake at your station? Tell us or fix it.](https://github.com/satviksinha/sg-mrt)
 - [aglose/apksim - Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.](https://github.com/aglose/apksim)
@@ -40,8 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [maybepratikk/tonette - Interface sounds for your React app, from one line of code. Tune them while you use it.](https://github.com/maybepratikk/tonette)
 - [context-dot-dev/slopsans - An OpenType font that underlines AI clichés as you type. Try it locally in your browser.](https://github.com/context-dot-dev/slopsans)
 - [paulirish/ThousandType - Make long numbers readable: fonts that visually group digits (1234567 → 1_234_567) without changing the text.](https://github.com/paulirish/ThousandType)
-- [paulirish/chromatype - syntax highlighting baked directly into a font, thx to OpenType amazingness](https://github.com/paulirish/chromatype)
-- [davatron5000/microlighter - A zero-dep syntax highlighter that uses the CSS Highlights API](https://github.com/davatron5000/microlighter)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
