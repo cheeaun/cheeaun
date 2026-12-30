@@ -41,7 +41,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [coworkinc/spamml - Small spam and phishing model for email that runs anywhere JavaScript runs](https://github.com/coworkinc/spamml)
 - [yunsii/fasttext.wasm.js - Node and Browser env supported WebAssembly version of fastText: Library for efficient text classification and representation learning.](https://github.com/yunsii/fasttext.wasm.js)
 - [surmon-china/text-language-detector - Zero-network text language detector powered by fastText WASM — works as an npm package or Cloudflare Worker RPC.](https://github.com/surmon-china/text-language-detector)
-- [AnaArsonist/ruido - A signature sound for every site.](https://github.com/AnaArsonist/ruido)
+- [AnaArsonist/ruido - A programmable sonic design system for the web. Create signature UI sounds in code with Web Audio. No audio files or runtime dependencies.](https://github.com/AnaArsonist/ruido)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
