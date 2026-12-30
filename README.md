@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [John-Leitch/John-Leitch.github.io](https://github.com/John-Leitch/John-Leitch.github.io)
 - [anomalyco/switchblade - A native keyboard launcher for macOS, Windows, and Linux, written in Blood.](https://github.com/anomalyco/switchblade)
 - [moinulmoin/oneg](https://github.com/moinulmoin/oneg)
 - [garfield-oo7/fly-around-sg - Walk and fly around Singapore in 3D. A browser game built with Three.js, TypeScript and open map data.](https://github.com/garfield-oo7/fly-around-sg)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [yunsii/fasttext.wasm.js - Node and Browser env supported WebAssembly version of fastText: Library for efficient text classification and representation learning.](https://github.com/yunsii/fasttext.wasm.js)
 - [surmon-china/text-language-detector - Zero-network text language detector powered by fastText WASM — works as an npm package or Cloudflare Worker RPC.](https://github.com/surmon-china/text-language-detector)
 - [AnaArsonist/ruido - A signature sound for every site.](https://github.com/AnaArsonist/ruido)
-- [minpeter/iosmux - Linux-first Apple dev toolkit for coding agents — one MIT Rust binary & MCP server for x86sim, remote xcodebuild, USB/RSD devices, vphone, QA, and shipping.](https://github.com/minpeter/iosmux)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
