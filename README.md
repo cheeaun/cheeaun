@@ -28,7 +28,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 
 <!-- starred repos start -->
 - [ThreeNativeHQ/threeblood - Three.js API in Blood for browser Wasm and WebGPU](https://github.com/ThreeNativeHQ/threeblood)
-- [s-kris/transfuse - A 2.33 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.](https://github.com/s-kris/transfuse)
+- [s-kris/transfuse - A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.](https://github.com/s-kris/transfuse)
 - [shiwaku/plateau-lod1-bldg-pmtiles](https://github.com/shiwaku/plateau-lod1-bldg-pmtiles)
 - [John-Leitch/John-Leitch.github.io](https://github.com/John-Leitch/John-Leitch.github.io)
 - [anomalyco/switchblade - A native keyboard launcher for macOS, Windows, and Linux, written in Blood.](https://github.com/anomalyco/switchblade)
