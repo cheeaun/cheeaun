@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [s-kris/transfuse - A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.](https://github.com/s-kris/transfuse)
 - [shiwaku/plateau-lod1-bldg-pmtiles](https://github.com/shiwaku/plateau-lod1-bldg-pmtiles)
 - [John-Leitch/John-Leitch.github.io](https://github.com/John-Leitch/John-Leitch.github.io)
 - [anomalyco/switchblade - A native keyboard launcher for macOS, Windows, and Linux, written in Blood.](https://github.com/anomalyco/switchblade)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [anomalyco/blood - A stupidly fast language for building anything.](https://github.com/anomalyco/blood)
 - [coworkinc/spamml - Small spam and phishing model for email that runs anywhere JavaScript runs](https://github.com/coworkinc/spamml)
 - [yunsii/fasttext.wasm.js - Node and Browser env supported WebAssembly version of fastText: Library for efficient text classification and representation learning.](https://github.com/yunsii/fasttext.wasm.js)
-- [surmon-china/text-language-detector - Zero-network text language detector powered by fastText WASM — works as an npm package or Cloudflare Worker RPC.](https://github.com/surmon-china/text-language-detector)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
