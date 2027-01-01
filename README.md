@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [ThreeNativeHQ/threeblood - Three.js API in Blood for browser Wasm and WebGPU](https://github.com/ThreeNativeHQ/threeblood)
 - [s-kris/transfuse - A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.](https://github.com/s-kris/transfuse)
 - [shiwaku/plateau-lod1-bldg-pmtiles](https://github.com/shiwaku/plateau-lod1-bldg-pmtiles)
 - [John-Leitch/John-Leitch.github.io](https://github.com/John-Leitch/John-Leitch.github.io)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [kamikaz1k/zeroduck - ZeroDuck — a Linux ARM64 Parquet reader written in zerolang, with DuckDB comparisons and instruction-level proofs. See how it works: https://kamikaz1k.github.io/zeroduck/](https://github.com/kamikaz1k/zeroduck)
 - [anomalyco/blood - A stupidly fast language for building anything.](https://github.com/anomalyco/blood)
 - [coworkinc/spamml - Small spam and phishing model for email that runs anywhere JavaScript runs](https://github.com/coworkinc/spamml)
-- [yunsii/fasttext.wasm.js - Node and Browser env supported WebAssembly version of fastText: Library for efficient text classification and representation learning.](https://github.com/yunsii/fasttext.wasm.js)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
