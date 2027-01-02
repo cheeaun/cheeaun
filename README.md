@@ -27,6 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
+- [clementrog/community-sans - A free typeface, drawn by everyone](https://github.com/clementrog/community-sans)
 - [ThreeNativeHQ/threeblood - The Three.js API as fast native code. One Blood source runs in the browser on WebGPU and natively on Linux, Windows, macOS and Android.](https://github.com/ThreeNativeHQ/threeblood)
 - [s-kris/transfuse - A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.](https://github.com/s-kris/transfuse)
 - [shiwaku/plateau-lod1-bldg-pmtiles](https://github.com/shiwaku/plateau-lod1-bldg-pmtiles)
@@ -41,7 +42,6 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 - [aglose/apksim - Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.](https://github.com/aglose/apksim)
 - [kamikaz1k/zeroduck - ZeroDuck — a Linux ARM64 Parquet reader written in zerolang, with DuckDB comparisons and instruction-level proofs. See how it works: https://kamikaz1k.github.io/zeroduck/](https://github.com/kamikaz1k/zeroduck)
 - [anomalyco/blood - A stupidly fast language for building anything.](https://github.com/anomalyco/blood)
-- [coworkinc/spamml - Small spam and phishing model for email that runs anywhere JavaScript runs](https://github.com/coworkinc/spamml)
 <!-- starred repos end -->
 
 See more of [my starred repos](https://github.com/stars/cheeaun/).
