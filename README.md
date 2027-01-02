@@ -27,7 +27,7 @@ Subscribe to my [newsletter](https://cheeaun.substack.com/)!
 ## 🌟 Recently starred repositories
 
 <!-- starred repos start -->
-- [ThreeNativeHQ/threeblood - Three.js API in Blood for browser Wasm and WebGPU](https://github.com/ThreeNativeHQ/threeblood)
+- [ThreeNativeHQ/threeblood - The Three.js API as fast native code. One Blood source runs in the browser on WebGPU and natively on Linux, Windows, macOS and Android.](https://github.com/ThreeNativeHQ/threeblood)
 - [s-kris/transfuse - A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.](https://github.com/s-kris/transfuse)
 - [shiwaku/plateau-lod1-bldg-pmtiles](https://github.com/shiwaku/plateau-lod1-bldg-pmtiles)
 - [John-Leitch/John-Leitch.github.io](https://github.com/John-Leitch/John-Leitch.github.io)
